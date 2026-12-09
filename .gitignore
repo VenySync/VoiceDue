@@ -1,0 +1,35 @@
+﻿# Dependencies
+node_modules/
+**/node_modules/
+
+# Python environments and bytecode
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment files and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Logs and generated output
+*.log
+dist/
+build/
+
+# Editors and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Large model and audio artifacts
+*.bin
+*.gguf
+*.pt
+*.onnx
+*.wav
+*.mp3
